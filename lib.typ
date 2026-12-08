@@ -356,6 +356,12 @@
 
 #let appendix(body) = {
   set heading(numbering: "A.1.1", supplement: "Appendix")
+  set math.equation(numbering: n => {
+    numbering("A.1", counter(heading).get().at(0), n)
+  })
+  set figure(numbering: (..n) => {
+    numbering("A.1", counter(heading).get().at(0), ..n)
+  })
   counter(heading).update(0)
   body
 }
