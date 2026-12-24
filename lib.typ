@@ -27,6 +27,8 @@
 #let cam-theisis-text(mode: "light", body) = {
   set text(font: "Open Sans", size: 1em, fill: _main-text-colour(mode: mode))
   set par(justify: true, leading: 0.786em, spacing: 1.35em)
+  // Code listings keep single spacing
+  show raw.where(block: true): set par(leading: 0.65em)
   show heading: set text(
     font: "Feijoa Bold-Cambridge",
     fill: _emphasis-text-colour(mode: mode),
