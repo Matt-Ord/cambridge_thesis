@@ -26,7 +26,7 @@
 
 #let cam-theisis-text(mode: "light", body) = {
   set text(font: "Open Sans", size: 1em, fill: _main-text-colour(mode: mode))
-  set par(justify: true)
+  set par(justify: true, leading: 0.786em, spacing: 1.35em)
   show heading: set text(
     font: "Feijoa Bold-Cambridge",
     fill: _emphasis-text-colour(mode: mode),
@@ -367,7 +367,7 @@
     other qualification at the University of Cambridge or any other University
     or similar institution except as declared in the preface and specified in
     the text. It does not exceed the prescribed word limit for the relevant
-    Degree Committee
+    Degree Committee.
     #align(right, context [
       #text(
         font: "Feijoa Bold-Cambridge",
